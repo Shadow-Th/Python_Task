@@ -1,0 +1,14 @@
+{
+    "P001": {
+        "name": "Laptop",
+        "category": "Electronics",
+        "price": 1200,
+        "stock": 7
+    },
+    "P002": {
+        "name": "Coffee",
+        "category": "Groceries",
+        "price": 5,
+        "stock": 70
+    }
+}
