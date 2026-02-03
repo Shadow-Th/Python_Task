@@ -3,12 +3,14 @@
         "name": "Laptop",
         "category": "Electronics",
         "price": 1200,
-        "stock": 7
+        "stock": 7,
+        "total price": 8400
     },
     "P002": {
         "name": "Coffee",
         "category": "Groceries",
         "price": 5,
-        "stock": 70
+        "stock": 70,
+        "total price": 350
     }
 }

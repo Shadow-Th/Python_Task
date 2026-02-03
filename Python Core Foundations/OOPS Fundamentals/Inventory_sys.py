@@ -70,7 +70,8 @@ class Inventory:
                 "name": p.name,
                 "category": p.category,
                 "price": p.price,
-                "stock": p.stock
+                "stock": p.stock,
+                "total price" : p.price * p.stock
             }
         with open(filename, "w") as f:
             json.dump(data, f, indent=4)
