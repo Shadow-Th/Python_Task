@@ -1,0 +1,32 @@
+{
+    "2": {
+        "type": "Hr",
+        "name": "Quincy",
+        "emp_id": "2",
+        "base_salary": 2000.0,
+        "attendance_log": [],
+        "project": null,
+        "skill": null
+    },
+    "3": {
+        "type": "Manager",
+        "name": "Sarah",
+        "emp_id": "3",
+        "base_salary": 1000.0,
+        "attendance_log": [],
+        "project": null,
+        "skill": null
+    },
+    "1": {
+        "type": "Developer",
+        "name": "Ani",
+        "emp_id": "1",
+        "base_salary": 10000.0,
+        "attendance_log": [],
+        "project": {
+            "project_name": "New project",
+            "deadline": "11-02-2026"
+        },
+        "skill": "Python"
+    }
+}

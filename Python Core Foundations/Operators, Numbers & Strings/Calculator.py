@@ -20,6 +20,6 @@ elif operation == '**':
 else:
     print("Invalid operation")'''
 
-'''a = input("Enter the expression: ")
+a = input("Enter the expression: ")
 result = eval(a)
-print("The result is:", result)'''
+print("The result is:", result)

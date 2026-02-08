@@ -1,24 +1,14 @@
 {
-    "CUST001": {
-        "name": "Alice",
-        "branch": "Downtown",
-        "ifscode": "BNK001",
-        "accno": "123456789",
-        "amount": 900,
-        "isBlocked": false,
-        "isLoAp": false,
-        "isLoapp": false,
-        "credit_score": 1
-    },
-    "CUST002": {
-        "name": "Ali",
-        "branch": "town",
-        "ifscode": "BNK002",
-        "accno": "09876543",
-        "amount": 1100,
-        "isBlocked": false,
-        "isLoAp": false,
-        "isLoapp": false,
-        "credit_score": 1
+    "1": {
+        "name": "tt",
+        "branch": "Main",
+        "ifscode": "BK01",
+        "accno": "222",
+        "cust_id": "1",
+        "amount": 1000.0,
+        "pin": "1111",
+        "credit_score": 750,
+        "loan_status": "None",
+        "transactions": []
     }
 }

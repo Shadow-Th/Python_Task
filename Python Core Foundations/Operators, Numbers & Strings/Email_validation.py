@@ -14,7 +14,7 @@ for i in range(len(email)):
         break
     else:
         print("valid email id")
-        break"""
+        break
 
 email =  input("Enter the email id")
 pos=0
@@ -27,4 +27,16 @@ for i in range(len(email)):
         break
     elif email[i] in "!#$%^&*()<>?/|}{~:;":
         print("invalid email id")
-        break
+        break"""
+
+import re
+def valid_email(email):
+    pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
+    if re.fullmatch(pattern, email):
+        return True
+    else:
+        return False
+    
+email = input("Enter the email id")
+valid_email(email)
+
