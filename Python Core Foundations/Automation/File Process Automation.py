@@ -2,7 +2,6 @@ import os
 import shutil
 import logging
 import csv
-import json
 import threading
 import pathlib
 from datetime import datetime
@@ -19,17 +18,13 @@ for folder in ["sales", "logs", "errors"]:
 
 for i in range(10):
     filename = SOURCE_DIR / f"sales_report_{i}.csv" 
-    
     with open(filename, "w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["ID", "Customer", "Amount"])
         for _ in range(75000):
             writer.writerow([fake.uuid4(), fake.name(), fake.random_number(digits=3)])
     print(f"Generated {filename.name}")
-
-for folder in ["sales", "logs", "errors"]:
-    (DEST_DIR / folder).mkdir(parents=True, exist_ok=True)
-
+ 
 logging.basicConfig(
     filename=BASE_DIR / "automation.log",
     level=logging.INFO,
@@ -101,5 +96,4 @@ def automate():
 
 if __name__ == "__main__":
     automate()
-
 

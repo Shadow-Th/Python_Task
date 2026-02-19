@@ -1,0 +1,12 @@
+INFO | 2026-02-10 20:22:02,921 | Found 5 files to classify.
+INFO | 2026-02-10 20:22:02,944 | Moved product_image.png to Unstructured
+INFO | 2026-02-10 20:22:02,944 | Classified IMAGE product_image.png as Unstructured
+INFO | 2026-02-10 20:22:02,974 | Moved system.log to Structured
+INFO | 2026-02-10 20:22:02,980 | Classified CSV system.log as Structured
+INFO | 2026-02-10 20:22:02,982 | Moved sales_0.csv to Structured
+INFO | 2026-02-10 20:22:02,984 | Classified CSV sales_0.csv as Structured
+INFO | 2026-02-10 20:22:03,006 | Moved product_0.xlsx to Structured
+INFO | 2026-02-10 20:22:03,006 | Classified Excel product_0.xlsx as Structured
+INFO | 2026-02-10 20:22:03,007 | Moved user_logs_0.json to Semi-Structured
+INFO | 2026-02-10 20:22:03,007 | Classified JSON user_logs_0.json as Semi-Structured
+INFO | 2026-02-10 20:22:03,008 | Classification cycle completed.

@@ -50,8 +50,6 @@ class Task:
         formatted_date = self.due_date.strftime("%Y-%m-%d %H:%M")
         return f"{status} {self.des} | Due: {formatted_date}"
 
-
-
 def save_tasks(task_list):
     try:
         with open(DB_PATH, "w") as f:
